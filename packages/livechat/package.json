@@ -74,7 +74,7 @@
 		"@types/webpack-env": "~1.18.8",
 		"@types/whatwg-fetch": "~0.0.33",
 		"autoprefixer": "^9.8.8",
-		"babel-loader": "~10.0.0",
+		"babel-loader": "~10.1.1",
 		"cross-env": "^7.0.3",
 		"css-loader": "^4.3.0",
 		"cssnano": "^7.1.7",
