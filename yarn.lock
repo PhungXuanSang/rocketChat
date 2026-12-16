@@ -10293,7 +10293,7 @@ __metadata:
     webdav: "npm:^4.11.5"
     webpack: "npm:~5.104.1"
     xml-crypto: "npm:~3.2.1"
-    xml-encryption: "npm:~4.0.0"
+    xml-encryption: "npm:~6.0.2"
     xml2js: "npm:~0.6.2"
     yaqrcode: "npm:^0.2.1"
     yoga-layout: "patch:yoga-layout@npm%3A3.2.1#~/.yarn/patches/yoga-layout-npm-3.2.1-51ec934670.patch"
@@ -37961,14 +37961,13 @@ __metadata:
   languageName: node
   linkType: hard
 
-"xml-encryption@npm:~4.0.0":
-  version: 4.0.0
-  resolution: "xml-encryption@npm:4.0.0"
+"xml-encryption@npm:~6.0.2":
+  version: 6.0.2
+  resolution: "xml-encryption@npm:6.0.2"
   dependencies:
-    "@xmldom/xmldom": "npm:^0.8.5"
+    "@xmldom/xmldom": "npm:^0.8.13"
     escape-html: "npm:^1.0.3"
-    xpath: "npm:0.0.32"
-  checksum: 10/319f5c0c591a5600f5f6846c9b27a69e6ecd7d4a2215cfb9ffac37490143d48239652097eae6ff33a0d55f8b534c03caa09e75ee260d89d3d1bc26802c1cfc36
+  checksum: 10/adcac4d50202f38f087ab490a076f8d9b501718b17f9abbbad6fb62f8350b0ffd513332cc5fd597578c243b79ea1e3aebc6913b224e321306d6ba54950ecb895
   languageName: node
   linkType: hard
 
