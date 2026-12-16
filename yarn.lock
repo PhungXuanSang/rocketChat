@@ -10175,7 +10175,7 @@ __metadata:
     iconv-lite: "npm:^0.6.3"
     image-size: "npm:^1.2.1"
     imap: "npm:^0.8.19"
-    ip-range-check: "npm:^0.2.0"
+    ip-range-check: "npm:^0.2.1"
     is-svg: "npm:^5.1.0"
     isolated-vm: "npm:5.0.4"
     jest: "npm:~30.2.0"
@@ -24681,16 +24681,16 @@ __metadata:
   languageName: node
   linkType: hard
 
-"ip-range-check@npm:^0.2.0":
-  version: 0.2.0
-  resolution: "ip-range-check@npm:0.2.0"
+"ip-range-check@npm:^0.2.1":
+  version: 0.2.1
+  resolution: "ip-range-check@npm:0.2.1"
   dependencies:
-    ipaddr.js: "npm:^1.0.1"
-  checksum: 10/35cd384e6b0b753eb47a6e3327575a797876983cb39415da5106fd0d04adb6fe86c9eaf5d01b56005428565119714c335f3cd6c5364318b287e8402b6311e062
+    ipaddr.js: "npm:^2.5.0"
+  checksum: 10/1ef4895aa8d9ad85549a11125b8b28ce39182818bc4e327ad974f81f77a6172811683e89b85ff5a8519f5025f9b4538014451d47ecc96b7e1bc50236ecc92faf
   languageName: node
   linkType: hard
 
-"ipaddr.js@npm:1.9.1, ipaddr.js@npm:^1.0.1":
+"ipaddr.js@npm:1.9.1":
   version: 1.9.1
   resolution: "ipaddr.js@npm:1.9.1"
   checksum: 10/864d0cced0c0832700e9621913a6429ccdc67f37c1bd78fb8c6789fff35c9d167cb329134acad2290497a53336813ab4798d2794fd675d5eb33b5fdf0982b9ca
@@ -24701,6 +24701,13 @@ __metadata:
   version: 2.2.0
   resolution: "ipaddr.js@npm:2.2.0"
   checksum: 10/9e1cdd9110b3bca5d910ab70d7fb1933e9c485d9b92cb14ef39f30c412ba3fe02a553921bf696efc7149cc653453c48ccf173adb996ec27d925f1f340f872986
+  languageName: node
+  linkType: hard
+
+"ipaddr.js@npm:^2.5.0":
+  version: 2.5.0
+  resolution: "ipaddr.js@npm:2.5.0"
+  checksum: 10/fa742655845845e38c3b6883c9bd9ff1d1619c73fe1d2ae97d96687daf3b8775394059135d9a91492c3f84019054ad876a9f73c43d2ecbe892aeb4b7ffb414f0
   languageName: node
   linkType: hard
 
