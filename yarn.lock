@@ -10156,7 +10156,7 @@ __metadata:
     express-rate-limit: "npm:^5.5.1"
     fast-glob: "npm:^3.3.3"
     fast-redact: "npm:^3.5.0"
-    fastq: "npm:^1.17.1"
+    fastq: "npm:^1.20.3"
     fflate: "npm:^0.8.2"
     file-type: "npm:^16.5.4"
     filenamify: "npm:^4.3.0"
@@ -22524,7 +22524,16 @@ __metadata:
   languageName: node
   linkType: hard
 
-"fastq@npm:^1.17.1, fastq@npm:^1.6.0":
+"fastq@npm:^1.20.3":
+  version: 1.20.3
+  resolution: "fastq@npm:1.20.3"
+  dependencies:
+    reusify: "npm:^1.0.4"
+  checksum: 10/952dfa14c62d6a6825baad9c836de6550ece1de4d5d6836203b0851f2c6432ce0aa8cf5fc53dda4560b3b62ce12ef53eeef3d7b9d66efc9a8ea78e5dfc78baf4
+  languageName: node
+  linkType: hard
+
+"fastq@npm:^1.6.0":
   version: 1.17.1
   resolution: "fastq@npm:1.17.1"
   dependencies:
